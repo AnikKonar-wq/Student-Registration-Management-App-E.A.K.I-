@@ -1,4 +1,4 @@
-# CampusFlow — Student Registration & Management App (React)
+# Educational Anik Konar Institution— Student Registration & Management App (React)
 
 A responsive Student Registration and Management application built with **React.js** and **Vite** by **Anik Konar**. Designed with modular components, clean props/state management, inline form validation, live search and filtering, and persistent `localStorage` storage.
 
