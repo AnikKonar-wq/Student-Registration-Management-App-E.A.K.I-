@@ -1,0 +1,75 @@
+export const DEPARTMENTS = [
+  'Computer Science',
+  'Electronics & Comm.',
+  'Mechanical Engineering',
+  'Information Technology',
+  'Civil Engineering',
+  'Data Science',
+];
+
+export const YEARS = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
+
+export const STATUSES = ['Active', 'On Leave', 'Graduated'];
+
+export const INITIAL_STUDENTS = [
+  {
+    id: 'stu-101',
+    rollNumber: 'CS2024001',
+    fullName: 'Aarav Sharma',
+    email: 'aarav.sharma@campus.edu',
+    phone: '9876543210',
+    department: 'Computer Science',
+    year: '3rd Year',
+    cgpa: '8.9',
+    status: 'Active',
+    createdAt: '2026-08-14T09:30:00.000Z',
+  },
+  {
+    id: 'stu-102',
+    rollNumber: 'IT2024014',
+    fullName: 'Priya Mukherjee',
+    email: 'priya.mukherjee@campus.edu',
+    phone: '9830123456',
+    department: 'Information Technology',
+    year: '2nd Year',
+    cgpa: '9.2',
+    status: 'Active',
+    createdAt: '2026-08-16T11:15:00.000Z',
+  },
+  {
+    id: 'stu-103',
+    rollNumber: 'EC2023009',
+    fullName: 'Rohan Das',
+    email: 'rohan.das@campus.edu',
+    phone: '9123456780',
+    department: 'Electronics & Comm.',
+    year: '4th Year',
+    cgpa: '8.1',
+    status: 'Active',
+    createdAt: '2026-08-18T14:20:00.000Z',
+  },
+  {
+    id: 'stu-104',
+    rollNumber: 'DS2025022',
+    fullName: 'Sneha Chatterjee',
+    email: 'sneha.chatterjee@campus.edu',
+    phone: '9434001122',
+    department: 'Data Science',
+    year: '1st Year',
+    cgpa: '8.7',
+    status: 'Active',
+    createdAt: '2026-09-02T10:00:00.000Z',
+  },
+  {
+    id: 'stu-105',
+    rollNumber: 'ME2023045',
+    fullName: 'Vikram Patel',
+    email: 'vikram.patel@campus.edu',
+    phone: '9988776655',
+    department: 'Mechanical Engineering',
+    year: '3rd Year',
+    cgpa: '7.6',
+    status: 'On Leave',
+    createdAt: '2026-09-10T16:45:00.000Z',
+  },
+];
